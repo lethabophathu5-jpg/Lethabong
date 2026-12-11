@@ -1,5 +1,5 @@
 // LETHABONG TRADING — edit the products and WhatsApp number below before launch.
-const WHATSAPP_NUMBER = "27XXXXXXXXX"; // Replace with your WhatsApp number, digits only, e.g. 27821234567.
+const WHATSAPP_NUMBER = " /const WHATSAPP_NUMBER = "27608239361" Replace with your WhatsApp number, digits only, e.g. 27821234567.
 const products = [
   {id:1,name:"Signature Fragrance",category:"Fragrance",price:299,image:"https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=700&q=80",tag:"Bestseller"},
   {id:2,name:"Everyday Glow Palette",category:"Makeup",price:189,image:"https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=700&q=80",tag:"Glow pick"},
